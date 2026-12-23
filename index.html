@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xtract — Xの画像・動画を、アカウントごとに整理して保存するMacアプリ</title>
+<meta name="description" content="Xの画像・動画を、アカウントごとに整理して保存するMacアプリ。LYNOX LLC 提供。">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root { --bg:#0b0d14; --panel:#131724; --text:#eef1f8; --sub:#9aa3b8; --cyan:#1de2e6; --violet:#8c61ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 80% -10%, rgba(140,97,255,.25), transparent 60%), radial-gradient(900px 500px at 0% 20%, rgba(29,226,230,.14), transparent 60%), var(--bg);
+         color:var(--text); font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; line-height:1.8; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { padding:72px 0 40px; text-align:center; }
+  header img { width:120px; height:120px; border-radius:26px; }
+  h1 { font-size:44px; margin:20px 0 4px; letter-spacing:.02em; }
+  .lead { color:var(--sub); font-size:18px; margin:0 0 28px; }
+  .btn { display:inline-block; padding:14px 28px; border-radius:12px; font-weight:700; text-decoration:none; color:#06080e;
+         background:linear-gradient(90deg,var(--cyan),var(--violet)); }
+  .meta { color:var(--sub); font-size:14px; margin-top:14px; }
+  section { padding:28px 0; }
+  h2 { font-size:24px; margin:0 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--sub); font-size:15px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .shots img { width:100%; border-radius:12px; border:1px solid rgba(255,255,255,.1); }
+  ol { padding-left:22px; } li { margin:6px 0; }
+  code { background:#1a2032; padding:2px 6px; border-radius:6px; font-size:14px; }
+  .note { color:var(--sub); font-size:14px; }
+  footer { padding:36px 0 56px; color:var(--sub); font-size:13px; text-align:center; }
+  a { color:var(--cyan); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="images/icon.png" alt="Xtract のアイコン">
+    <h1>Xtract</h1>
+    <p class="lead">Xの画像・動画を、アカウントごとに整理して保存するMacアプリ</p>
+    <a class="btn" href="https://github.com/lynox-llc/Xtract/releases/latest">最新版をダウンロード</a>
+    <div class="meta">バージョン 1.8.1 ・ macOS 14 以降 ・ Appleシリコン（Mシリーズ）</div>
+  </header>
+
+  <section>
+    <h2>特長</h2>
+    <div class="grid">
+      <div class="card"><h3>アカウントごとに整理</h3><p>保存先に @アカウントID のフォルダを作り、写真と動画に分けて保存します。</p></div>
+      <div class="card"><h3>元のサイズ・最高画質</h3><p>画像は元サイズ、動画は検出できたMP4のうち最高画質を保存します。</p></div>
+      <div class="card"><h3>二重保存をしない</h3><p>保存済みは印がつき、同じものを重ねて保存しません。差分追加にも対応します。</p></div>
+      <div class="card"><h3>保存ライブラリ</h3><p>ユーザー別・種類別・期間別に見られます。Quick Look で素早く確認できます。</p></div>
+      <div class="card"><h3>安全側の動き</h3><p>制限の応答が返ったら、取得・保存を止めて知らせます。自動では再開しません。</p></div>
+      <div class="card"><h3>データはMacの中だけ</h3><p>保存した情報は外部へ送信しません。パスワードもアプリには保存されません。</p></div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <h2>画面</h2>
+    <div class="shots">
+      <img src="images/screenshot-1.png" alt="Xtract の画面（保存前）" onerror="this.parentNode.parentNode.style.display='none'">
+      <img src="images/screenshot-2.png" alt="Xtract の画面（保存ライブラリ）" onerror="this.style.display='none'">
+    </div>
+  </section>
+
+  <section>
+    <h2>インストール</h2>
+    <ol>
+      <li><a href="https://github.com/lynox-llc/Xtract/releases/latest">Releases</a> から <code>Xtract-v1.8.1-macOS.zip</code> をダウンロードします。</li>
+      <li>ダブルクリックで展開し、<code>Xtract.app</code> を「アプリケーション」フォルダへ移して開きます。</li>
+      <li>初回は警告が出ます。「システム設定」→「プライバシーとセキュリティ」の「このまま開く」を押してください。</li>
+    </ol>
+    <p class="note">この版は Apple の公証を受けていません。</p>
+  </section>
+
+  <section>
+    <h2>ご利用にあたって</h2>
+    <p class="note">保存したメディアの著作権は、それぞれの投稿者にあります。個人で楽しむ範囲で使い、再投稿や配布はしないでください。鍵アカウントの投稿は、人に見せたり公開したりしないでください。Xの利用規約を守ってご利用ください。XはX Corp.の商標です。本アプリはX Corp.とは関係ありません。</p>
+    <p class="note">不具合の報告：アプリ内の「不具合を報告」から、またはメール（sales@lynox.co.jp）でご連絡ください。</p>
+  </section>
+
+  <footer>© LYNOX LLC ・ <a href="https://github.com/lynox-llc/Xtract">GitHub</a></footer>
+</div>
+</body>
+</html>
