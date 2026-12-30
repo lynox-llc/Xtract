@@ -9,7 +9,7 @@ Xの画像・動画を、アカウントごとに整理して保存するMacア�
 **[⬇ 最新版をダウンロード（Releases）](https://github.com/lynox-llc/Xtract/releases/latest)** ｜ [紹介ページ](https://lynox-llc.github.io/Xtract/)
 
 - 対応：macOS 14 以降 ／ Appleシリコン（Mシリーズ）
-- 現在の版：1.8.1
+- 現在の版：1.8.2
 
 <p align="center">
   <img src="images/screenshot-1.png" width="48%" alt="Xtract の画面（保存前）">
@@ -30,19 +30,15 @@ Xの画像・動画を、アカウントごとに整理して保存するMacア�
 
 ## インストール
 
-1. [Releases](https://github.com/lynox-llc/Xtract/releases/latest) から `Xtract-v1.8.1-macOS.zip` をダウンロードします。
+1. [Releases](https://github.com/lynox-llc/Xtract/releases/latest) から `Xtract-v1.8.2-macOS.zip` をダウンロードします。
 2. ダブルクリックで展開し、できた `Xtract.app` を「アプリケーション」フォルダへ移します。
 3. `Xtract.app` を開きます。
 
-### 初回の警告について
+### 初回の起動について
 
-この版は、Apple の公証を受けていません。初回は「開発元を検証できません」という警告が出ます。
+この版は、LYNOX LIMITED LIABILITY COMPANY の Developer ID で署名し、Apple の公証を受けています。初回に確認画面が出たら「開く」を押してください。
 
-1. いったん警告を閉じます。
-2. 「システム設定」→「プライバシーとセキュリティ」を開き、下のほうの「このまま開く」を押します。
-3. 確認のダイアログで、もう一度「開く」を押します。
-
-macOS 14 では、`Xtract.app` を右クリックして「開く」を選んでも開けます。
+以前の版から入れ替えたときは、キーチェーンの確認が出ることがあります。Macのログインパスワードを入れて「常に許可」を押してください。
 
 ## 使い方
 
